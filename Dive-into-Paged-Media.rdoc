@@ -1,13 +1,13 @@
-## Creating Objects in the Console
+== Creating Objects in the Console
 
-### Creating Collections
+=== Creating Collections
 
  col = Collection.new(title: ['Test Collection'])
  col.depositor='user@example.com'
  col.edit_users=['user@example.com']
  col.save
 
-### Creating Paged Work and Adding to Collection
+=== Creating Paged Work and Adding to Collection
 
  work = PagedWork.new(title: ['Test Work'])
  work.depositor='user@example.com'
@@ -16,7 +16,7 @@
  work.save
  col.members << work
 
-### Creating Container and Adding to Paged Work
+=== Creating Container and Adding to Paged Work
 
  c = Container.new(title: 'Test Container')
  c.save
@@ -24,7 +24,7 @@
  work.save
  col.save
 
-### Creating Pages and Adding to Container
+=== Creating Pages and Adding to Container
 
  f1 = FileSet.new(title: ['Page 1'])
  f1.depositor='user@example.com'
